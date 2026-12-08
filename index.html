@@ -161,6 +161,14 @@ h2{
   font-size:clamp(68px,13vw,168px);letter-spacing:-.005em;text-shadow:0 0 70px rgba(240,200,120,.28)}
 .amount small{display:block;margin-top:22px;font-family:var(--text);font-weight:500;
   font-size:clamp(11px,1.05vw,13px);letter-spacing:.26em;text-transform:uppercase;color:var(--gold);line-height:2}
+.reward{margin:clamp(18px,2vw,28px) 0 0;padding:6px 0 6px 22px;max-width:46ch;border-left:2px solid var(--gold)}
+.reward p{margin:0;font-family:var(--display);font-weight:500;font-style:italic;color:var(--gold-br);font-size:clamp(22px,2.4vw,30px);line-height:1.25}
+.reward cite{display:block;margin-top:10px;font-style:normal;font-family:var(--text);font-size:clamp(11px,1vw,13px);letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.covers{list-style:none;margin:0;padding:0}
+.covers li{position:relative;padding:10px 0 10px 26px;border-bottom:1px solid var(--hair);font-size:clamp(15px,1.25vw,17px);color:var(--body)}
+.covers li:first-child{padding-top:0}
+.covers li::before{content:"";position:absolute;left:2px;top:calc(50% - 4px);width:8px;height:8px;background:var(--gold);transform:rotate(45deg)}
+.covers li:first-child::before{top:calc(50% - 9px)}
 .fineprint{margin-top:22px;font-size:clamp(14px,1.15vw,16px);color:var(--muted)}
 
 /* ---------- booking ---------- */
@@ -242,9 +250,10 @@ a:focus-visible,.btn:focus-visible{outline:2px solid var(--gold-br);outline-offs
 <section class="sect"><div class="glow"></div><div class="fr"><i></i><i></i><i></i><i></i></div><div class="wrap">
       <span class="rail">The package</span>
       <h2>Eight nights in Ramadan, both cities</h2>
-      <p class="lede">Umrah in the month of Ramadan: four nights in Makkah, then four in Madinah, in a four-star
-        hotel in Makkah and a five-star hotel beside the Prophet's Mosque. Turkish Airlines flights, the visa, every
-        transfer and a full ziyarat programme are handled. You arrive, and the rest is taken care of.</p>
+      <blockquote class="reward">
+        <p>&ldquo;Umrah in Ramadan is equal to Hajj.&rdquo;</p>
+        <cite>The Prophet, peace be upon him &middot; Sahih al-Bukhari 1782 &middot; Sahih Muslim 1256</cite>
+      </blockquote>
       <div class="facts">
         <div><span class="rail">Dates</span><span class="fv">17 &ndash; 25 February</span><span class="fn">2027 &middot; 8 nights &middot; Ramadan</span></div>
         <div><span class="rail">Nights</span><span class="fv">4 + 4 nights</span><span class="fn">Makkah, then Madinah</span></div>
@@ -254,9 +263,6 @@ a:focus-visible,.btn:focus-visible{outline:2px solid var(--gold-br);outline-offs
 <section class="sect"><div class="glow"></div><div class="fr"><i></i><i></i><i></i><i></i></div><div class="wrap">
       <span class="rail">Accommodation</span>
       <h2>Where you are staying</h2>
-      <p class="lede">Two hotels, both named up front: a four-star in Makkah with a free 24-hour shuttle to the Haram,
-        and a five-star a few minutes' walk from the Prophet's Mosque. Quad rooms throughout &mdash; four single beds,
-        not two doubles shared between four.</p>
 
       <div class="hotel">
         <div class="shots">
@@ -330,12 +336,16 @@ a:focus-visible,.btn:focus-visible{outline:2px solid var(--gold-br);outline-offs
       <span class="rail">Price</span>
       <h2>What it costs</h2>
       <div class="pricebox">
-        <div class="amount">&pound;1,699<small>Per person<br>Four sharing a room</small></div>
+        <div class="amount">&pound;1,699<small>Per person</small></div>
         <div>
-          <p>That covers the Turkish Airlines flights, both hotels, the Umrah visa, every ground transfer
-            and the full ziyarat programme.</p>
-          <p>Rooms are quad throughout, four sharing. Payment is in full, in one go &mdash; there is no deposit.
-            Once your place is secured we send the flight times and the day-by-day itinerary.</p>
+          <ul class="covers">
+            <li>Turkish Airlines flights</li>
+            <li>Both hotels</li>
+            <li>Umrah visa</li>
+            <li>Every ground transfer</li>
+            <li>Full ziyarat programme</li>
+            <li>Quad rooms throughout, four sharing</li>
+          </ul>
           <p class="fineprint">Places are limited and go in the order payments are received. This trip is for men aged 18 and over.</p>
         </div>
       </div></div></section>
@@ -346,11 +356,11 @@ a:focus-visible,.btn:focus-visible{outline:2px solid var(--gold-br);outline-offs
         is paid in full to secure your place.</p>
       <ol class="steps">
         <li><span class="rail">Step one</span><h3>Fill in the booking form</h3>
-          <p>Your details, your passport photo page and your vaccination certificate. Sending the form does not hold a place.</p></li>
+          <p>Your details and your passport photo page. Sending the form does not hold a place.</p></li>
         <li><span class="rail">Step two</span><h3>We check and approve it</h3>
           <p>We confirm a place is available, then email you the payment details and a date to pay by.</p></li>
-        <li><span class="rail">Step three</span><h3>Pay in full to secure it</h3>
-          <p>Your place is secured when the &pound;1,699 clears. That is when we send the flight times and the full itinerary.</p></li>
+        <li><span class="rail">Step three</span><h3>Payment</h3>
+          <p>Your place is secured when the &pound;1,699 clears. We then add you to the WhatsApp group chat for the full Umrah group, where you get the flight times, the full itinerary and every update.</p></li>
       </ol>
       <div class="cta">
         <a class="btn btn-solid" href="https://forms.gle/RkCPmq2b9FuVVHzz9" target="_blank" rel="noopener">Book your place</a>
